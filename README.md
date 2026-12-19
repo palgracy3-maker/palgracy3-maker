@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Gracy Pal! 👋
 
-<!--
-**palgracy3-maker/palgracy3-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MBA Graduate | Aspiring Business Analyst
 
-Here are some ideas to get you started:
+I'm an aspiring Business Analyst interested in Artificial Intelligence, Data Analysis and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills & Technologies
+- Python (Basic)
+- SQL (Basic)
+- MS Excel
+- AI & Machine Learning Fundamentals
+- Data Analysis Fundamentals
+- Problem Solving & Analytical Thinking
+
+### 🚀 Featured Project
+**Gracy AI – Smart Personal Assistant**
+
+An AI-powered application built using Python, Google Gemini API and Gradio.
+
+Features:
+- Personal AI Assistant
+- Resume Analyzer
+- Career Guidance
+- English Practice
+- Interview Preparation
+- General AI Chat
+
+### 📚 Currently Learning
+- Artificial Intelligence & Machine Learning
+- Python Programming
+- SQL & Data Analysis
+
+### 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/gracy-pal-9a2260288/)
+
+Thanks for visiting my profile! 😊
